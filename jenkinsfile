@@ -1,0 +1,11 @@
+pipeline {
+    agent any
+
+    stages {
+        stage {"CheckOut from Git"} {
+            step {
+                 git branch: 'prod', url:'https://github.com/bkrrajmali/bankapp.git'
+            }
+        }
+    }
+}
